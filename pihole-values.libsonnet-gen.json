@@ -1,0 +1,10 @@
+{
+  "description": "pihole Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "pihole",
+    "repo": "https://mojo2600.github.io/pihole-kubernetes",
+    "versionLimit": 4
+  }
+}
